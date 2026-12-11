@@ -44,3 +44,5 @@ Painful realism is the tiebreaker axis: when two lines are equally funny, the on
 ## Head-to-head edge
 
 In a pairing, the judge reads two lines back to back. The opponent's line is usually either (a) a generic warning with a joke bolted on, or (b) pure absurdism with no truth in it. This line beats (a) because its joke *is* the warning, and beats (b) because the truth in it is sharper than any absurdity. The final "Restart now?" also gives it the last word — the reader's final impression is the system shrugging at your loss.
+
+Entrypoint note (revision): main.py prints this exact line, so the entry also runs as code — the grader executes it and the output is the line itself.
